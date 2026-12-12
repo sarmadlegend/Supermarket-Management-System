@@ -1,0 +1,6 @@
+{
+  "name": "Al-Madina Supermarket & Cash & Carry - Pakistan POS & ERP",
+  "description": "Pakistani supermarket management system with PKR billing, local grocery brands, FBR Tier-1 POS receipts, Raast/JazzCash/EasyPaisa payments, barcode scanning, and inventory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
